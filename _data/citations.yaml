@@ -1,5 +1,16 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- title: 'Mind Your Language and Your Cue When Judging the Past: A Psycholinguistic
+    Model of Temporal Concord'
+  authors:
+  - Aymeric Collart
+  publisher: Journal of Psycholinguistic Research
+  date: '2026-12-01'
+  link: https://doi.org/10.1007/s10936-026-10328-8
+  id: doi:10.1007/s10936-026-10328-8
+  orcid: 0000-0002-8902-0758
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1017/langcog.2023.49
   title: Past and future time reference processing teased apart in Paiwan, an endangered
     Formosan language
